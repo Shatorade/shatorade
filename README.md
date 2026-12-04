@@ -5,7 +5,7 @@
 
 ### ◈ TECHNOLOGY · NATURE · EXPERIMENTAL ART ◈
 
-*Where organic systems meet the digital world.*
+* At the intersection of art and technology and it’s breathtaking.*
 
 <br>
 
@@ -15,11 +15,11 @@
 
 ---
 
-## ◈ WELCOME TO THE LABORATORY
+## ◈ WELCOME TO MY LAYER
 
 **I'm happy you're here.**
 
-Velvet Obsidian Flux is an independent creative technology practice exploring the relationship between nature, electronics, programming and experimental art.
+Velvet Obsidian Flux is an independent Artist exploring the relationships between nature, electronics, programming and experimental art.
 
 I am fascinated by the structures and behaviors of living systems: the delicate architecture of leaves, the movement of insects, the geometry of wings, the hidden networks beneath the forest floor.
 
