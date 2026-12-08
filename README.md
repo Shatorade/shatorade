@@ -6,11 +6,41 @@
 ### ◈ TECHNOLOGY · NATURE · EXPERIMENTAL ART ◈
 
 <p align="center">
-  <img
-    src="https://www.svgrepo.com/download/521654/moth.svg"
-    width="115"
-    alt="Moth"
-  />
+  <svg width="120" height="120" viewBox="0 0 200 200"
+       xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+      <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#e8c9ff"/>
+        <stop offset="50%" stop-color="#a8d8c8"/>
+        <stop offset="100%" stop-color="#d9a7d9"/>
+      </linearGradient>
+    </defs>
+
+    <g fill="url(#wing)" stroke="#b99acb" stroke-width="1.5">
+      <path d="M100 96 C75 35 18 15 20 75 C22 110 63 135 96 105 Z"/>
+      <path d="M100 96 C125 35 182 15 180 75 C178 110 137 135 104 105 Z"/>
+      <path d="M96 105 C65 100 45 130 65 165 C85 155 96 130 100 108 Z"/>
+      <path d="M104 105 C135 100 155 130 135 165 C115 155 104 130 100 108 Z"/>
+    </g>
+
+    <g fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".8">
+      <path d="M100 95 Q65 55 30 52"/>
+      <path d="M100 95 Q135 55 170 52"/>
+      <path d="M98 108 Q75 130 67 153"/>
+      <path d="M102 108 Q125 130 133 153"/>
+    </g>
+
+    <g fill="#e9d5fa">
+      <ellipse cx="100" cy="96" rx="5" ry="23"/>
+      <circle cx="100" cy="70" r="5"/>
+    </g>
+
+    <g fill="none" stroke="#d9b9ec" stroke-width="2">
+      <path d="M98 73 Q82 48 72 43"/>
+      <path d="M102 73 Q118 48 128 43"/>
+    </g>
+  </svg>
 </p>
 
 * At the intersection of art and technology and it’s breathtaking.*
