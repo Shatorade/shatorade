@@ -5,6 +5,14 @@
 
 ### ◈ TECHNOLOGY · NATURE · EXPERIMENTAL ART ◈
 
+<p align="center">
+  <img
+    src="https://www.svgrepo.com/download/521654/moth.svg"
+    width="115"
+    alt="Moth"
+  />
+</p>
+
 * At the intersection of art and technology and it’s breathtaking.*
 
 <br>
