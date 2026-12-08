@@ -95,7 +95,7 @@ UNDER CONSTRUCTION
 
 ### SIGNAL: QUIET
 
-*Working beneath the surface.*
+*Moving through the shadows, Working under the radar*
 
 Building new systems. Exploring unfamiliar territory. Following ideas that have yet to take shape.
 
